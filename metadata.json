@@ -1,0 +1,5 @@
+{
+  "name": "Projeto Conversor SPED",
+  "description": "A high-performance Brazil SPED Fiscal (EFD) processor for converting TXT to Excel/Structured Data and back, maintaining strict parent-child hierarchy and Block 9 recalculation.",
+  "requestFramePermissions": []
+}
